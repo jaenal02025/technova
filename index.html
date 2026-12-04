@@ -3,44 +3,170 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jaenal - TKJ Ubuntu Lab</title>
+<title>TechNova - 3 Materi Utama</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#0f0a1e;color:#fff}
-.top{display:flex;align-items:center;gap:12px;padding:16px 5%;background:#0f0a1e;border-bottom:1px solid #3b2a5d}
-.top b{font-size:13px;letter-spacing:.5px;color:#c4b5fd}
-.top h1{font-size:17px}
-.top h1 span{color:#f97316}
-.badge{display:inline-block;background:#2e1065;color:#fbbf24;padding:8px 14px;border-radius:100px;font-size:12px;margin:25px 5% 15px;border:1px solid #7c3aed}
-.hero{padding:10px 5% 30px}
-.hero h2{font-size:38px;line-height:1.1}
-.hero h2 span{color:#a855f7}
-.hero p{color:#c4b5fd;margin:18px 0 25px;line-height:1.6;font-size:15px}
-.hero p b{color:#fff}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn1{background:linear-gradient(90deg,#7c3aed,#f97316);padding:13px 22px;border-radius:12px;color:#fff;text-decoration:none;font-weight:700}
-.btn2{border:1px solid #7c3aed;padding:13px 22px;border-radius:12px;color:#fff;text-decoration:none}
-.term{background:#1e1440;border:1px solid #4c1d95;border-radius:16px;margin:20px 5%;padding:18px;overflow:hidden}
-.term-top{display:flex;justify-content:space-between;margin-bottom:15px}
-.dots span{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px}
-.term code{color:#fbbf24;font-family:monospace}
-.section{padding:30px 5% 60px;text-align:center}
-.section small{color:#f97316;letter-spacing:2px;font-weight:700;font-size:12px}
-.section h2{font-size:30px;margin:10px 0}
-.section p{color:#c4b5fd;font-size:14px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
-.grid button{background:#1e1440;border:1px solid #4c1d95;color:#fff;padding:14px;border-radius:12px;font-size:14px}
-.grid button.active{background:linear-gradient(90deg,#7c3aed,#f97316);border-color:#7c3aed}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{background:#0f0f12;color:#fff;line-height:1.6}
+  a{text-decoration:none;color:inherit}
+  nav{position:sticky;top:12px;z-index:99;max-width:1000px;margin:12px auto 0;background:rgba(255,255,255,.08);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-radius:100px;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:22px;font-weight:900}.logo span{color:#a855f7}
+  .menu{display:flex;gap:18px;font-size:14px;font-weight:600;color:#ccc}
+  .btn-nav{background:#a855f7;padding:8px 16px;border-radius:100px;font-weight:700;font-size:13px}
+  .hero{max-width:1100px;margin:40px auto;padding:0 20px;text-align:center}
+  .hero h1{font-size:44px;line-height:1.1;letter-spacing:-1.5px}.hero h1 em{color:#a855f7;font-style:normal}
+  .hero p{color:#aaa;max-width:650px;margin:14px auto 0}
+  .wrap{max-width:1100px;margin:0 auto;padding:40px 20px}
+  .label{color:#a855f7;font-weight:800;letter-spacing:2px;font-size:12px;text-transform:uppercase;text-align:center;display:block}
+  .judul{font-size:32px;text-align:center;margin:8px 0 8px}
+  .sub{text-align:center;color:#999;max-width:650px;margin:0 auto}
+  /* 3 MATERI */
+  .materi-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:28px}
+  .materi{background:#16161a;border:1px solid #26262b;border-radius:22px;overflow:hidden}
+  .materi-top{padding:22px 22px 0}
+  .icon{width:56px;height:56px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px}
+  .i1{background:#a855f722}.i2{background:#2575fc22}.i3{background:#38ef7d22}
+  .materi h3{font-size:22px;margin:14px 0 6px}
+  .materi p.desc{color:#999;font-size:14px}
+  .meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+  .meta span{background:#222;border:1px solid #333;padding:5px 10px;border-radius:100px;font-size:12px;color:#ccc}
+  .bab{border-top:1px solid #26262b}
+  details{padding:15px 22px;border-bottom:1px solid #26262b}
+  details:last-child{border-bottom:0}
+  summary{cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  summary::after{content:"+";color:#a855f7;font-size:22px;font-weight:900}
+  details[open] summary::after{content:"-"}
+  details ul{margin:10px 0 0 18px;color:#aaa;font-size:14px;display:grid;gap:6px}
+  details p{color:#aaa;font-size:14px;margin-top:8px}
+  .btn-materi{display:block;margin:18px 22px 22px;background:#a855f7;text-align:center;padding:12px;border-radius:12px;font-weight:800}
+  .btn-materi2{display:block;margin:18px 22px 22px;background:#2575fc;text-align:center;padding:12px;border-radius:12px;font-weight:800}
+  .btn-materi3{display:block;margin:18px 22px 22px;background:#11a06a;text-align:center;padding:12px;border-radius:12px;font-weight:800}
+  .info-bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:22px}
+  .info{background:#1a1a1e;border:1px solid #2a2a2e;border-radius:16px;padding:18px;text-align:center}
+  .info b{font-size:20px;display:block}.info span{color:#999;font-size:13px}
+  form{background:#fff;border-radius:18px;padding:20px;display:grid;gap:12px;max-width:600px;margin:20px auto 0}
+  input,textarea,select{width:100%;padding:13px;border:1.5px solid #eee;border-radius:12px;font-size:14px;outline:none;color:#222}
+  form button{background:#111;color:#fff;border:0;padding:14px;border-radius:12px;font-weight:800;cursor:pointer}
+  footer{text-align:center;padding:24px;color:#666;font-size:13px}
+  @media(max-width:800px){.materi-grid,.info-bar{grid-template-columns:1fr}.hero h1{font-size:34px}.menu{display:none}}
 </style>
 </head>
 <body>
-<div class="top">
-<div style="width:44px;height:44px;min-width:44px;background:white;border:3px solid #f97316;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;line-height:1;box-shadow:0 0 0 2px #7c3aed"><span style="color:#7c3aed;font-weight:900;font-size:13px">SMK</span><span style="color:#f97316;font-weight:900;font-size:8px">BANJAR ASRI</span></div>
-<div><b>SMK BANJAR ASRI CIMAUNG</b><h1>TKJ <span>Ubuntu Lab</span></h1></div>
-</div>
 
-<div class="badge">● E-Modul Administrasi Sistem Jaringan (ASJ) • 12 Bab Lengkap</div>
-<div class="hero">
-<h2>Eksplorasi <span>Linux Ubuntu</span> untuk TKJ</h2>
-<p>Panduan praktikum interaktif full materi server, struktur direktori visual, manajemen user, hak akses <span style="color:#fbbf24">rwx</span>, hingga konfigurasi DHCP & DNS untuk siswa <b>SMK Banjar Asri Cimaung.</b></p>
-<div class="btns"><a class="btn
+<nav>
+  <div class="logo">Tech<span>Nova</span>.</div>
+  <div class="menu"><a href="#">Rumah</a><a href="#materi">3 Materi</a><a href="#kontak">Kontak</a></div>
+  <a href="#kontak" class="btn-nav">Daftar →</a>
+</nav>
+
+<header class="hero">
+  <h1>Belajar 3 Materi<br><em>TechNova</em> Sampai Bisa.</h1>
+  <p>Ga perlu bingung mulai dari mana. Kami susun 3 materi ini urut dari dasar sampai bisa bikin proyek beneran. Cocok buat pemula total.</p>
+</header>
+
+<section class="wrap" id="materi">
+  <span class="label">3 Materi Utama</span>
+  <h2 class="judul">Pilih Materi Kamu</h2>
+  <p class="sub">Setiap materi ada 4 bab, ada prakteknya, dan ada tugas akhir. Bisa diambil satu-satu atau paket lengkap 3 materi.</p>
+
+  <div class="materi-grid">
+
+    <!-- MATERI 1 -->
+    <div class="materi">
+      <div class="materi-top">
+        <div class="icon i1">🌐</div>
+        <h3>Materi 1: Pengembangan Web</h3>
+        <p class="desc">Bikin website dari nol, dari yang cuma bisa dibuka sampai bisa jualan online.</p>
+        <div class="meta"><span>📚 4 Bab</span><span>⏱️ 8 Pertemuan</span><span>⭐ Pemula</span></div>
+      </div>
+      <div class="bab">
+        <details open><summary>Bab 1: Dasar Web & HTML</summary>
+          <ul><li>Apa itu website, domain, hosting?</li><li>Struktur HTML: heading, paragraf, gambar, link</li><li>Praktek: Bikin halaman profil diri</li></ul>
+        </details>
+        <details><summary>Bab 2: CSS & Desain Biar Cantik</summary>
+          <ul><li>Warna, font, layout flex & grid</li><li>Bikin website responsive di HP</li><li>Praktek: Ubah profil diri jadi portofolio keren</li></ul>
+        </details>
+        <details><summary>Bab 3: JavaScript Biar Hidup</summary>
+          <ul><li>Tombol, form, pop-up, animasi</li><li>Validasi form & hitung ongkir</li><li>Praktek: Bikin kalkulator & form order</li></ul>
+        </details>
+        <details><summary>Bab 4: Proyek Akhir - Toko Online</summary>
+          <ul><li>Bikin katalog produk + keranjang</li><li>Checkout via WhatsApp & QRIS</li><li>Cara upload ke internet (deploy) biar bisa dibuka orang</li><li><b>Tugas Akhir:</b> Website toko online kamu sendiri</li></ul>
+        </details>
+      </div>
+      <a href="#kontak" class="btn-materi">Ambil Materi 1 →</a>
+    </div>
+
+    <!-- MATERI 2 -->
+    <div class="materi">
+      <div class="materi-top">
+        <div class="icon i2">💡</div>
+        <h3>Materi 2: Konsultasi TI</h3>
+        <p class="desc">Belajar mikir kayak konsultan IT: bedah masalah bisnis, lalu kasih solusi teknologi yang tepat.</p>
+        <div class="meta"><span>📚 4 Bab</span><span>⏱️ 6 Pertemuan</span><span>⭐ Pemula</span></div>
+      </div>
+      <div class="bab">
+        <details open><summary>Bab 1: Apa Itu Konsultasi TI?</summary>
+          <ul><li>Kerja konsultan TI itu ngapain aja?</li><li>Bedanya teknisi, programmer, & konsultan</li><li>Studi kasus: Toko yang sepi karena belum online</li></ul>
+        </details>
+        <details><summary>Bab 2: Cara Bedah Masalah Bisnis</summary>
+          <ul><li>Cara wawancara klien (tanya yang tepat)</li><li>Cari masalah utama: omzet, admin ribet, pelanggan kabur</li><li>Praktek: Bikin daftar masalah dari studi kasus UMKM</li></ul>
+        </details>
+        <details><summary>Bab 3: Bikin Solusi & Rencana</summary>
+          <ul><li>Pilih solusi: website, aplikasi kasir, atau WA otomatis?</li><li>Hitung biaya & waktu pengerjaan</li><li>Praktek: Bikin proposal 1 halaman</li></ul>
+        </details>
+        <details><summary>Bab 4: Presentasi & Menangani Klien</summary>
+          <ul><li>Cara presentasi biar klien ngerti & percaya</li><li>Cara jawab "Mahal banget?" & "Kok lama?"</li><li><b>Tugas Akhir:</b> Presentasi solusi untuk 1 bisnis beneran</li></ul>
+        </details>
+      </div>
+      <a href="#kontak" class="btn-materi2">Ambil Materi 2 →</a>
+    </div>
+
+    <!-- MATERI 3 -->
+    <div class="materi">
+      <div class="materi-top">
+        <div class="icon i3">🎨</div>
+        <h3>Materi 3: Desain UI/UX</h3>
+        <p class="desc">Belajar bikin desain aplikasi & website yang cantik TAPI juga gampang dipakai.</p>
+        <div class="meta"><span>📚 4 Bab</span><span>⏱️ 6 Pertemuan</span><span>⭐ Pemula</span></div>
+      </div>
+      <div class="bab">
+        <details open><summary>Bab 1: Dasar UI vs UX</summary>
+          <ul><li>UI = tampilan, UX = rasa nyaman pakainya</li><li>Kenapa desain bagus tapi sepi pembeli?</li><li>Contoh desain bagus vs desain jelek</li></ul>
+        </details>
+        <details><summary>Bab 2: Riset & Wireframe</summary>
+          <ul><li>Kenali siapa pengguna kamu</li><li>Bikin sketsa kasar (wireframe) di kertas / Figma</li><li>Praktek: Wireframe aplikasi ojek online sederhana</li></ul>
+        </details>
+        <details><summary>Bab 3: Desain di Figma</summary>
+          <ul><li>Warna, font, tombol, jarak yang enak dilihat</li><li>Bikin desain HP & website di Figma</li><li>Praktek: Desain ulang 1 halaman website</li></ul>
+        </details>
+        <details><summary>Bab 4: Prototype & Uji Coba</summary>
+          <ul><li>Bikin prototype bisa diklik</li><li>Tes ke 3 teman: bisa dipakai tanpa bingung?</li><li><b>Tugas Akhir:</b> Desain lengkap 1 aplikasi (5 halaman)</li></ul>
+        </details>
+      </div>
+      <a href="#kontak" class="btn-materi3">Ambil Materi 3 →</a>
+    </div>
+
+  </div>
+
+  <div class="info-bar">
+    <div class="info"><b>3 Materi • 12 Bab</b><span>Total 20 pertemuan, bisa online / offline</span></div>
+    <div class="info"><b>Sertifikat + Portofolio</b><span>Setelah selesai, dapat sertifikat & 3 proyek jadi</span></div>
+    <div class="info"><b>Paket Lengkap Hemat 30%</b><span>Ambil 3 materi sekaligus lebih murah</span></div>
+  </div>
+</section>
+
+<section class="wrap" id="kontak" style="text-align:center">
+  <span class="label">Daftar Sekarang</span>
+  <h2 class="judul">Mau ambil materi yang mana?</h2>
+  <p class="sub">Isi form ini, kami hubungi via WhatsApp untuk jadwal & harga.</p>
+  <form onsubmit="alert('Terima kasih! Kami akan hubungi kamu via WhatsApp.');return false;">
+    <input type="text" placeholder="Nama Anda" required>
+    <input type="text" placeholder="No. WhatsApp" required>
+    <select><option>Pilih Materi</option><option>Materi 1 - Pengembangan Web</option><option>Materi 2 - Konsultasi TI</option><option>Materi 3 - Desain UI/UX</option><option>Paket Lengkap 3 Materi (Hemat 30%)</option></select>
+    <textarea rows="3" placeholder="Ceritakan tujuan kamu belajar... (cth: mau bikin website toko)"></textarea>
+    <button type="submit">Daftar Sekarang →</button>
+  </form>
+</section>
+
+<footer>© 2026 TechNova • 3 Materi: Web, Konsultasi TI, Desain UI/UX</footer>
+</body>
+</html>
